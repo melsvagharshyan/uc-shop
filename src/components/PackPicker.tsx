@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import type { LocalPrices } from "@/lib/pricing";
 import { PACKS, telegramOrderLink, type UcPack } from "@/lib/shop";
 import type { Dictionary } from "@/i18n/dictionaries/en";
-import Airdrop from "./Airdrop";
 import { TelegramIcon } from "./icons";
 import UcImage from "./UcImage";
 
@@ -18,7 +17,6 @@ function UcVisual({ tier }: { tier: number }) {
   const phone = 50 + tier * 9; // 50px … 95px
   return (
     <div className="relative mx-auto mt-3 grid h-24 w-full place-items-center sm:mt-0 sm:h-28">
-      <div className="absolute h-16 w-24 rounded-full bg-amber-400/25 blur-2xl transition-colors group-hover:bg-amber-400/40 sm:h-20 sm:w-32" />
       <div
         style={{ "--w": `${desktop}px`, "--w-sm": `${phone}px` } as React.CSSProperties}
         className="relative w-[var(--w-sm)] transition-transform duration-300 group-hover:-translate-y-1 group-hover:scale-105 sm:w-[var(--w)]"
@@ -27,26 +25,6 @@ function UcVisual({ tier }: { tier: number }) {
       </div>
     </div>
   );
-}
-
-// Cards tilt toward the mouse and a soft light follows it (mouse only,
-// and never for people who turned on "reduce motion").
-function tilt(e: React.PointerEvent<HTMLElement>) {
-  if (e.pointerType !== "mouse") return;
-  if (!window.matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches) return;
-  const el = e.currentTarget;
-  const r = el.getBoundingClientRect();
-  const x = (e.clientX - r.left) / r.width;
-  const y = (e.clientY - r.top) / r.height;
-  el.style.setProperty("--ry", `${(x - 0.5) * 12}deg`);
-  el.style.setProperty("--rx", `${(0.5 - y) * 12}deg`);
-  el.style.setProperty("--mx", `${x * 100}%`);
-  el.style.setProperty("--my", `${y * 100}%`);
-}
-
-function untilt(e: React.PointerEvent<HTMLElement>) {
-  e.currentTarget.style.setProperty("--rx", "0deg");
-  e.currentTarget.style.setProperty("--ry", "0deg");
 }
 
 // UC amounts count up from 0 the first time the packs scroll into view.
@@ -116,27 +94,18 @@ export default function PackPicker({
               key={pack.id}
               type="button"
               onClick={() => setSelected(pack)}
-              onPointerMove={tilt}
-              onPointerLeave={untilt}
               aria-pressed={active}
-              className={`pack-card group glass relative overflow-hidden rounded-3xl p-4 text-start hover:-translate-y-1 sm:p-6 ${
+              className={`group glass transition relative overflow-hidden rounded-3xl p-4 text-start hover:-translate-y-1 sm:p-6 ${
                 active
-                  ? "ring-2 ring-amber-400 shadow-[0_0_40px_-8px_rgba(251,191,36,.6)]"
+                  ? "ring-2 ring-amber-400 bg-amber-400/[0.06]"
                   : "hover:ring-1 hover:ring-white/30"
               }`}
             >
               {pack.tag && (
-                <span className="absolute end-3 top-3 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-black sm:text-xs">
+                <span className="absolute end-3 top-3 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-black sm:text-xs">
                   {t[pack.tag]}
                 </span>
               )}
-              <div
-                className={`absolute -start-10 -top-10 h-32 w-32 rounded-full blur-3xl transition-opacity ${
-                  active ? "bg-amber-400/40 opacity-100" : "bg-amber-400/20 opacity-0 group-hover:opacity-100"
-                }`}
-              />
-              <div className="pack-shine pointer-events-none absolute inset-0" />
-              {active && <Airdrop className="absolute start-2 top-2 z-10 h-[72px] w-[52px] sm:start-3 sm:h-24 sm:w-[68px]" />}
               <UcVisual tier={i} />
               <div className="relative mt-3">
                 <div className="font-display text-2xl font-bold leading-none text-white tabular-nums sm:text-3xl">
@@ -170,22 +139,22 @@ export default function PackPicker({
       <div className="glass-strong mt-6 rounded-3xl p-4 sm:p-6">
         <div className="flex flex-col gap-4 md:flex-row md:items-end">
           <label className="flex-1">
-            <span className="mb-2 block text-sm font-medium text-white/70">
-              {t.playerId} <span className="text-white/40">{t.optional}</span>
+            <span className="mb-2 block text-sm font-medium text-white/80">
+              {t.playerId} <span className="text-white/55">{t.optional}</span>
             </span>
             <input
               inputMode="numeric"
               placeholder={t.placeholder}
               value={playerId}
               onChange={(e) => setPlayerId(e.target.value.replace(/[^\d]/g, ""))}
-              className="w-full rounded-2xl border border-white/15 bg-black/30 px-4 py-3.5 text-lg text-white placeholder:text-white/30 outline-none backdrop-blur transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/20"
+              className="w-full rounded-2xl border border-white/15 bg-black/30 px-4 py-3.5 text-lg text-white placeholder:text-white/40 outline-none backdrop-blur transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/20"
             />
           </label>
           <a
             href={telegramOrderLink(selected, playerId, languageName, selected && prices.byPack[selected.id].label)}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-gold btn-pulse flex items-center justify-center gap-3 rounded-2xl px-6 py-4 text-lg font-bold md:min-w-[300px]"
+            className="btn-gold flex items-center justify-center gap-3 rounded-2xl px-6 py-4 text-lg font-bold md:min-w-[300px]"
           >
             <TelegramIcon className="h-6 w-6" />
             {selected ? (
@@ -198,7 +167,7 @@ export default function PackPicker({
             )}
           </a>
         </div>
-        <p className="mt-3 text-center text-sm text-white/50 md:text-start">
+        <p className="mt-3 text-center text-sm text-white/65 md:text-start">
           {t.hint}
         </p>
       </div>

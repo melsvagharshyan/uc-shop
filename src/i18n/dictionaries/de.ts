@@ -22,7 +22,7 @@ const de: Dictionary = {
   },
   perks: [
     { title: "Schnelle Lieferung", text: "Meist in 5–15 Minuten" },
-    { title: "100 % sicher", text: "Aufladung nur per Spieler-ID, kein Passwort nötig" },
+    { title: "Sicher aufladen", text: "Aufladung nur per Spieler-ID, kein Passwort nötig" },
     { title: "Echter Support", text: "Sprich mit einem echten Menschen auf Telegram" },
   ],
   packs: {
@@ -46,6 +46,7 @@ const de: Dictionary = {
     cta: "Hol dir deine UC",
     delivered: "geliefert",
   },
+  reviews: { title: "Kundenbewertungen", subtitle: "Feedback von Spielern, die bei uns aufgeladen haben" },
   how: {
     title: "So geht's",
     steps: [

@@ -22,7 +22,7 @@ const ru: Dictionary = {
   },
   perks: [
     { title: "Быстрая доставка", text: "Обычно 5–15 минут" },
-    { title: "100% безопасно", text: "Только по Player ID, пароль не нужен" },
+    { title: "Безопасное пополнение", text: "Только по Player ID, пароль не нужен" },
     { title: "Живая поддержка", text: "Общайтесь с реальным человеком в Telegram" },
   ],
   packs: {
@@ -46,6 +46,7 @@ const ru: Dictionary = {
     cta: "Получить UC",
     delivered: "доставлено",
   },
+  reviews: { title: "Отзывы клиентов", subtitle: "Что говорят игроки, которые пополнялись у нас" },
   how: {
     title: "Как это работает",
     steps: [

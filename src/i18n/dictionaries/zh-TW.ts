@@ -21,7 +21,7 @@ const zhTW: Dictionary = {
   },
   perks: [
     { title: "快速到帳", text: "通常 5–15 分鐘" },
-    { title: "100% 安全", text: "僅憑玩家 ID 儲值，不需要密碼" },
+    { title: "安全儲值", text: "僅憑玩家 ID 儲值，不需要密碼" },
     { title: "真人客服", text: "在 Telegram 上與真人對話" },
   ],
   packs: {
@@ -45,6 +45,7 @@ const zhTW: Dictionary = {
     cta: "取得 UC",
     delivered: "已到帳",
   },
+  reviews: { title: "顧客評價", subtitle: "在我們這裡儲值過的玩家怎麼說" },
   how: {
     title: "購買流程",
     steps: [

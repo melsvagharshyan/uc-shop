@@ -22,7 +22,7 @@ const uz: Dictionary = {
   },
   perks: [
     { title: "Tez yetkazish", text: "Odatda 5–15 daqiqa" },
-    { title: "100% xavfsiz", text: "Faqat o‘yinchi ID orqali, parol kerak emas" },
+    { title: "Xavfsiz to‘ldirish", text: "Faqat o‘yinchi ID orqali, parol kerak emas" },
     { title: "Haqiqiy yordam", text: "Telegram’da haqiqiy inson bilan gaplashing" },
   ],
   packs: {
@@ -46,6 +46,7 @@ const uz: Dictionary = {
     cta: "UC olish",
     delivered: "yetkazildi",
   },
+  reviews: { title: "Mijozlar fikrlari", subtitle: "Bizda to‘ldirgan o‘yinchilar fikri" },
   how: {
     title: "Qanday ishlaydi",
     steps: [

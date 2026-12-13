@@ -22,7 +22,7 @@ const ms: Dictionary = {
   },
   perks: [
     { title: "Penghantaran pantas", text: "Biasanya 5–15 minit" },
-    { title: "100% selamat", text: "Tambah nilai melalui Player ID sahaja, tiada kata laluan" },
+    { title: "Tambah nilai selamat", text: "Tambah nilai melalui Player ID sahaja, tiada kata laluan" },
     { title: "Sokongan sebenar", text: "Berbual dengan orang sebenar di Telegram" },
   ],
   packs: {
@@ -46,6 +46,7 @@ const ms: Dictionary = {
     cta: "Dapatkan UC",
     delivered: "dihantar",
   },
+  reviews: { title: "Ulasan pelanggan", subtitle: "Maklum balas pemain yang telah tambah nilai dengan kami" },
   how: {
     title: "Cara beli",
     steps: [

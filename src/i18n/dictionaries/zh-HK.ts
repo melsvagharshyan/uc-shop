@@ -21,7 +21,7 @@ const zhHK: Dictionary = {
   },
   perks: [
     { title: "極速到賬", text: "通常 5–15 分鐘" },
-    { title: "100% 安全", text: "只憑玩家 ID 增值，唔使密碼" },
+    { title: "安全增值", text: "只憑玩家 ID 增值，唔使密碼" },
     { title: "真人客服", text: "喺 Telegram 同真人傾" },
   ],
   packs: {
@@ -45,6 +45,7 @@ const zhHK: Dictionary = {
     cta: "取得 UC",
     delivered: "已到賬",
   },
+  reviews: { title: "客戶評價", subtitle: "喺我哋度增值過嘅玩家點講" },
   how: {
     title: "購買流程",
     steps: [

@@ -22,7 +22,7 @@ const fr: Dictionary = {
   },
   perks: [
     { title: "Livraison rapide", text: "En général 5 à 15 minutes" },
-    { title: "100 % sûr", text: "Recharge par ID joueur uniquement, sans mot de passe" },
+    { title: "Recharge sécurisée", text: "Recharge par ID joueur uniquement, sans mot de passe" },
     { title: "Vrai support", text: "Parlez à une vraie personne sur Telegram" },
   ],
   packs: {
@@ -46,6 +46,7 @@ const fr: Dictionary = {
     cta: "Obtenir mes UC",
     delivered: "livré",
   },
+  reviews: { title: "Avis clients", subtitle: "Ce qu'en disent les joueurs qui ont rechargé chez nous" },
   how: {
     title: "Comment ça marche",
     steps: [

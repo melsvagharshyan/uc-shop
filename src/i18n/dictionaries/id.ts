@@ -21,7 +21,7 @@ const id: Dictionary = {
   },
   perks: [
     { title: "Pengiriman cepat", text: "Biasanya 5–15 menit" },
-    { title: "100% aman", text: "Top up hanya lewat Player ID, tanpa kata sandi" },
+    { title: "Top up aman", text: "Top up hanya lewat Player ID, tanpa kata sandi" },
     { title: "Support asli", text: "Chat dengan orang sungguhan di Telegram" },
   ],
   packs: {
@@ -45,6 +45,7 @@ const id: Dictionary = {
     cta: "Dapatkan UC",
     delivered: "terkirim",
   },
+  reviews: { title: "Ulasan pelanggan", subtitle: "Kata pemain yang sudah top up di sini" },
   how: {
     title: "Cara kerja",
     steps: [

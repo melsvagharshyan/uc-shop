@@ -21,7 +21,7 @@ const vi: Dictionary = {
   },
   perks: [
     { title: "Giao nhanh", text: "Thường trong 5–15 phút" },
-    { title: "An toàn 100%", text: "Chỉ nạp bằng ID người chơi, không cần mật khẩu" },
+    { title: "Nạp an toàn", text: "Chỉ nạp bằng ID người chơi, không cần mật khẩu" },
     { title: "Hỗ trợ thật", text: "Trò chuyện với người thật trên Telegram" },
   ],
   packs: {
@@ -45,6 +45,7 @@ const vi: Dictionary = {
     cta: "Nhận UC ngay",
     delivered: "đã giao",
   },
+  reviews: { title: "Đánh giá của khách hàng", subtitle: "Cảm nhận của người chơi đã nạp tại đây" },
   how: {
     title: "Cách mua",
     steps: [

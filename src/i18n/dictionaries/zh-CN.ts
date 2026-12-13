@@ -21,7 +21,7 @@ const zhCN: Dictionary = {
   },
   perks: [
     { title: "极速到账", text: "通常 5–15 分钟" },
-    { title: "100% 安全", text: "仅凭玩家 ID 充值，无需密码" },
+    { title: "安全充值", text: "仅凭玩家 ID 充值，无需密码" },
     { title: "真人客服", text: "在 Telegram 上与真人沟通" },
   ],
   packs: {
@@ -45,6 +45,7 @@ const zhCN: Dictionary = {
     cta: "获取 UC",
     delivered: "已到账",
   },
+  reviews: { title: "客户评价", subtitle: "在我们这里充值过的玩家怎么说" },
   how: {
     title: "购买流程",
     steps: [

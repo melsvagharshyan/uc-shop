@@ -22,7 +22,7 @@ const ptBR: Dictionary = {
   },
   perks: [
     { title: "Entrega rápida", text: "Normalmente em 5–15 minutos" },
-    { title: "100% seguro", text: "Recarga só pelo ID do jogador, sem senha" },
+    { title: "Recarga segura", text: "Recarga só pelo ID do jogador, sem senha" },
     { title: "Suporte de verdade", text: "Fale com uma pessoa real no Telegram" },
   ],
   packs: {
@@ -46,6 +46,7 @@ const ptBR: Dictionary = {
     cta: "Pegar meu UC",
     delivered: "entregue",
   },
+  reviews: { title: "Avaliações de clientes", subtitle: "O que dizem os jogadores que recarregaram com a gente" },
   how: {
     title: "Como funciona",
     steps: [

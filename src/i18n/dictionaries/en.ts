@@ -22,7 +22,7 @@ const en = {
   },
   perks: [
     { title: "Fast delivery", text: "Usually 5–15 minutes" },
-    { title: "100% safe", text: "Top-up by Player ID only, no password needed" },
+    { title: "Safe top-up", text: "Top-up by Player ID only, no password needed" },
     { title: "Real support", text: "Talk to a real person on Telegram" },
   ],
   packs: {
@@ -46,6 +46,7 @@ const en = {
     cta: "Get your UC",
     delivered: "delivered",
   },
+  reviews: { title: "Customer reviews", subtitle: "Feedback from players we've topped up" },
   how: {
     title: "How it works",
     steps: [

@@ -21,7 +21,7 @@ const th: Dictionary = {
   },
   perks: [
     { title: "ส่งไว", text: "ปกติภายใน 5–15 นาที" },
-    { title: "ปลอดภัย 100%", text: "เติมด้วย Player ID เท่านั้น ไม่ต้องใช้รหัสผ่าน" },
+    { title: "เติมอย่างปลอดภัย", text: "เติมด้วย Player ID เท่านั้น ไม่ต้องใช้รหัสผ่าน" },
     { title: "แอดมินตัวจริง", text: "คุยกับคนจริงใน Telegram" },
   ],
   packs: {
@@ -45,6 +45,7 @@ const th: Dictionary = {
     cta: "รับ UC ของคุณ",
     delivered: "ส่งแล้ว",
   },
+  reviews: { title: "รีวิวจากลูกค้า", subtitle: "ความเห็นจากผู้เล่นที่เติม UC กับเรา" },
   how: {
     title: "วิธีสั่งซื้อ",
     steps: [

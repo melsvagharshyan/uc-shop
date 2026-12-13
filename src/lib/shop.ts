@@ -49,6 +49,20 @@ export const RECENT_ORDERS: RecentOrder[] = [
   { nickname: "HeadShot21", uc: 660, date: "2026-12-10" },
 ];
 
+// ─── Customer reviews (shown in the "Customer reviews" section) ──────────
+// Only add REAL reviews customers sent you (for example on Telegram), in the
+// customer's own words and language. Newest first. If the list is empty,
+// the section is hidden.
+//   name:    how the customer wants to be shown (first name or nickname)
+//   country: optional two-letter country code, e.g. "AM", "RU", "TR"
+//   rating:  1 to 5 stars
+//   date:    YYYY-MM-DD
+// Example:
+//   { name: "Arman", country: "AM", rating: 5, text: "Got 660 UC in 10 minutes, thanks!", date: "2026-12-12" },
+export type Review = { name: string; country?: string; rating: 1 | 2 | 3 | 4 | 5; text: string; date: string };
+
+export const REVIEWS: Review[] = [];
+
 export function maskNickname(nickname: string) {
   const name = nickname.trim();
   if (name.length <= 4) return `${name.slice(0, 1)}***`;

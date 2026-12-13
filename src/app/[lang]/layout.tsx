@@ -1,19 +1,32 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Rajdhani } from "next/font/google";
+import { Exo_2, Inter, Noto_Sans_Arabic, Noto_Sans_Myanmar, Noto_Sans_Thai } from "next/font/google";
 import { languageAlternates, LOCALES, localeInfo } from "@/i18n/config";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { absoluteUrl, SITE_NAME, SITE_URL, VERIFICATION } from "@/lib/site";
 import "../globals.css";
 
+// Body text: Inter, very easy to read on screens.
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin", "latin-ext", "cyrillic", "vietnamese"],
 });
 
-const rajdhani = Rajdhani({
-  variable: "--font-rajdhani",
-  subsets: ["latin"],
-  weight: ["600", "700"],
+// Headings: Exo 2, a bold gaming look that also has Cyrillic and Vietnamese
+// letters, so Russian, Uzbek and Vietnamese headings match the others.
+const exo = Exo_2({
+  variable: "--font-exo",
+  subsets: ["latin", "latin-ext", "cyrillic", "vietnamese"],
+});
+
+// Inter has no Arabic, Thai or Burmese letters. These fill the gap; the
+// browser only downloads one when a page actually uses that script.
+const notoArabic = Noto_Sans_Arabic({ variable: "--font-noto-ar", subsets: ["arabic"], preload: false });
+const notoThai = Noto_Sans_Thai({ variable: "--font-noto-th", subsets: ["thai"], preload: false });
+const notoMyanmar = Noto_Sans_Myanmar({
+  variable: "--font-noto-my",
+  subsets: ["myanmar"],
+  weight: ["400", "600", "700"],
+  preload: false,
 });
 
 export async function generateStaticParams() {
@@ -79,7 +92,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
     <html
       lang={locale}
       dir={localeInfo(locale).dir}
-      className={`${inter.variable} ${rajdhani.variable} antialiased`}
+      className={`${inter.variable} ${exo.variable} ${notoArabic.variable} ${notoThai.variable} ${notoMyanmar.variable} antialiased`}
     >
       <body className="font-sans">{children}</body>
     </html>

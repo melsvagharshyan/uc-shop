@@ -22,7 +22,7 @@ const tr: Dictionary = {
   },
   perks: [
     { title: "Hızlı teslimat", text: "Genellikle 5–15 dakika" },
-    { title: "%100 güvenli", text: "Sadece oyuncu ID'si ile yükleme, şifre gerekmez" },
+    { title: "Güvenli yükleme", text: "Sadece oyuncu ID'si ile yükleme, şifre gerekmez" },
     { title: "Gerçek destek", text: "Telegram'da gerçek bir kişiyle konuş" },
   ],
   packs: {
@@ -46,6 +46,7 @@ const tr: Dictionary = {
     cta: "UC'ni al",
     delivered: "teslim edildi",
   },
+  reviews: { title: "Müşteri yorumları", subtitle: "Bizden yükleme yapan oyuncular ne diyor" },
   how: {
     title: "Nasıl çalışır",
     steps: [
