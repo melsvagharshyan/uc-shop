@@ -15,6 +15,21 @@ body {
   color: #fff;
 }
 
+/* Everything clickable shows the hand cursor (Tailwind v4 doesn't by default) */
+a[href],
+button,
+summary,
+select,
+label:has(input[type="checkbox"], input[type="radio"]),
+[role="button"],
+[role="option"] {
+  cursor: pointer;
+}
+button:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
 /* ── Image fallbacks ──────────────────────────────────────
    Real images come from public/images/ (see src/app/page.tsx).
    These gradients show while a file is missing. */

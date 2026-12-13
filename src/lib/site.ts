@@ -1,8 +1,8 @@
 // ─── Your website address ────────────────────────────────────────────────
-// Search engines need the real, public address of the site. Set it in a
-// .env.local file (see .env.example) or in your hosting dashboard:
-//   NEXT_PUBLIC_SITE_URL=https://your-domain.com
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/+$/, "");
+// The live address search engines use for every link, sitemap entry and
+// preview. NEXT_PUBLIC_SITE_URL (in .env.local or your hosting dashboard)
+// can override it, e.g. for a test deployment.
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.uc-shop.online").replace(/\/+$/, "");
 
 export const SITE_NAME = "UC Shop";
 
