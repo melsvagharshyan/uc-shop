@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const ptBR: Dictionary = {
   meta: {
-    title: "Comprar UC PUBG Mobile Barato e Rápido | UC Shop",
-    description: "Compre UC do PUBG Mobile barato e seguro pelo ID do jogador. Recarga em 5–15 minutos, sem senha. Peça pelo Telegram @uc_shop_pubg_uc.",
-    keywords: ["comprar UC PUBG Mobile", "recarga UC PUBG", "UC barato", "UC PUBG pelo ID", "loja de UC PUBG", "comprar UC Telegram"],
+    title: "Comprar UC PUBG Mobile Rápido e Seguro | UC Shop",
+    description: "Compre UC do PUBG Mobile com rapidez e segurança pelo ID do jogador. Recarga em 5–15 minutos, sem senha, com suporte de verdade. Peça pelo Telegram @uc_shop_pubg_uc.",
+    keywords: ["comprar UC PUBG Mobile", "recarga UC PUBG", "UC PUBG pelo ID", "loja de UC PUBG", "comprar UC Telegram", "recarga UC rápida"],
   },
   about: {
     title: "Comprar UC do PUBG Mobile online",
-    p1: "A UC Shop é um jeito rápido e barato de comprar UC (Unknown Cash) do PUBG Mobile. A recarga vai direto para sua conta usando só o ID do jogador: sem login e sem senha. Use UC no Royale Pass, skins, roupas, caixas e muito mais.",
+    p1: "A UC Shop é um jeito rápido e fácil de comprar UC (Unknown Cash) do PUBG Mobile. A recarga vai direto para sua conta usando só o ID do jogador: sem login e sem senha. Use UC no Royale Pass, skins, roupas, caixas e muito mais.",
     p2: "Escolha um pacote de {min} a {max} UC, mande o pedido pelo Telegram e receba seu UC em minutos. Atendemos jogadores do Brasil e do mundo todo, todos os dias.",
   },
   nav: { packs: "Pacotes", how: "Como funciona", faq: "Dúvidas", contact: "Contato", language: "Idioma" },
@@ -17,7 +17,7 @@ const ptBR: Dictionary = {
     titleTop: "Recarregue",
     titleAccent: "UC no PUBG Mobile",
     subtitle:
-      "Recarga de UC barata, rápida e segura pelo ID do jogador. Escolha um pacote, chame a gente no Telegram e pronto.",
+      "Recarga de UC rápida e segura pelo ID do jogador. Escolha um pacote, chame a gente no Telegram e pronto.",
     buyNow: "Comprar UC",
   },
   perks: [

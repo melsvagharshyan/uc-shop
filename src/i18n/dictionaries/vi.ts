@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const vi: Dictionary = {
   meta: {
-    title: "Nạp UC PUBG Mobile Giá Rẻ, Nhanh Chóng | UC Shop",
-    description: "Nạp UC PUBG Mobile giá rẻ và an toàn bằng ID người chơi. Nhận UC trong 5–15 phút, không cần mật khẩu. Đặt hàng qua Telegram @uc_shop_pubg_uc.",
-    keywords: ["nạp UC PUBG Mobile", "mua UC giá rẻ", "nạp UC bằng ID", "shop UC PUBG", "nạp PUBG Mobile", "mua UC qua Telegram"],
+    title: "Nạp UC PUBG Mobile Nhanh Chóng, An Toàn | UC Shop",
+    description: "Nạp UC PUBG Mobile nhanh và an toàn bằng ID người chơi. Nhận UC trong 5–15 phút, không cần mật khẩu, có hỗ trợ tận tình. Đặt hàng qua Telegram @uc_shop_pubg_uc.",
+    keywords: ["nạp UC PUBG Mobile", "mua UC PUBG", "nạp UC bằng ID", "shop UC PUBG", "nạp PUBG Mobile", "mua UC qua Telegram"],
   },
   about: {
     title: "Mua UC PUBG Mobile trực tuyến",
-    p1: "UC Shop là cách nhanh và tiết kiệm để nạp UC (Unknown Cash) PUBG Mobile. Chúng tôi nạp UC thẳng vào tài khoản của bạn chỉ bằng ID người chơi: không cần đăng nhập, không cần mật khẩu. Dùng UC để mua Royale Pass, skin, trang phục, hòm đồ và nhiều hơn nữa.",
+    p1: "UC Shop là cách nhanh và tiện lợi để nạp UC (Unknown Cash) PUBG Mobile. Chúng tôi nạp UC thẳng vào tài khoản của bạn chỉ bằng ID người chơi: không cần đăng nhập, không cần mật khẩu. Dùng UC để mua Royale Pass, skin, trang phục, hòm đồ và nhiều hơn nữa.",
     p2: "Chọn gói từ {min} đến {max} UC, gửi đơn qua Telegram và nhận UC trong vài phút. Chúng tôi phục vụ người chơi trên toàn thế giới mỗi ngày.",
   },
   nav: { packs: "Gói nạp", how: "Cách mua", faq: "Hỏi đáp", contact: "Liên hệ", language: "Ngôn ngữ" },
@@ -16,7 +16,7 @@ const vi: Dictionary = {
     badge: "Đang online · giao nhanh",
     titleTop: "Nạp",
     titleAccent: "UC PUBG Mobile",
-    subtitle: "Nạp UC giá rẻ, nhanh và an toàn bằng ID người chơi. Chọn gói, nhắn cho chúng tôi qua Telegram là xong.",
+    subtitle: "Nạp UC nhanh và an toàn bằng ID người chơi. Chọn gói, nhắn cho chúng tôi qua Telegram là xong.",
     buyNow: "Mua UC ngay",
   },
   perks: [

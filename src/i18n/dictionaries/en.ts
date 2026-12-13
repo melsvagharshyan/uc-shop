@@ -2,13 +2,13 @@
 // "{n}" and "{uc}" are filled in by the page.
 const en = {
   meta: {
-    title: "Buy PUBG Mobile UC Cheap & Instant Top-Up | UC Shop",
-    description: "Buy PUBG Mobile UC cheap and safe by Player ID. UC top-up in 5–15 minutes, no password needed. Order on Telegram @uc_shop_pubg_uc.",
-    keywords: ["buy PUBG Mobile UC", "PUBG UC top up", "cheap PUBG UC", "PUBG Mobile UC shop", "UC top up by Player ID", "buy UC on Telegram"],
+    title: "Buy PUBG Mobile UC Fast & Safe by Player ID | UC Shop",
+    description: "Buy PUBG Mobile UC fast and safe by Player ID. UC top-up in 5–15 minutes, no password needed, real support. Order on Telegram @uc_shop_pubg_uc.",
+    keywords: ["buy PUBG Mobile UC", "PUBG UC top up", "PUBG Mobile UC shop", "UC top up by Player ID", "buy UC on Telegram", "PUBG UC instant delivery"],
   },
   about: {
     title: "Buy PUBG Mobile UC online",
-    p1: "UC Shop is a fast and affordable way to buy PUBG Mobile UC (Unknown Cash). We top up UC straight to your account using only your Player ID: no login and no password. Spend your UC on the Royale Pass, skins, outfits, crates and more.",
+    p1: "UC Shop is a fast and easy way to buy PUBG Mobile UC (Unknown Cash). We top up UC straight to your account using only your Player ID: no login and no password. Spend your UC on the Royale Pass, skins, outfits, crates and more.",
     p2: "Pick a pack from {min} to {max} UC, send your order on Telegram, and get your UC within minutes. We serve players all over the world, every day.",
   },
   nav: { packs: "Packs", how: "How it works", faq: "FAQ", contact: "Contact", language: "Language" },
@@ -17,7 +17,7 @@ const en = {
     titleTop: "Top up",
     titleAccent: "PUBG Mobile UC",
     subtitle:
-      "Cheap, fast and safe UC top-ups by Player ID. Pick a pack, message us on Telegram, and you're done.",
+      "Fast and safe UC top-ups by Player ID. Pick a pack, message us on Telegram, and you're done.",
     buyNow: "Buy UC now",
   },
   perks: [

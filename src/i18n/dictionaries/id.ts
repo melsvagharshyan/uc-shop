@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const id: Dictionary = {
   meta: {
-    title: "Top Up UC PUBG Mobile Murah & Cepat | UC Shop",
-    description: "Top up UC PUBG Mobile murah dan aman lewat Player ID. UC masuk dalam 5–15 menit, tanpa kata sandi. Pesan di Telegram @uc_shop_pubg_uc.",
-    keywords: ["top up UC PUBG murah", "beli UC PUBG Mobile", "top up PUBG via ID", "UC PUBG termurah", "jual UC PUBG", "top up UC Telegram"],
+    title: "Top Up UC PUBG Mobile Cepat & Aman | UC Shop",
+    description: "Top up UC PUBG Mobile cepat dan aman lewat Player ID. UC masuk dalam 5–15 menit, tanpa kata sandi, dibantu admin asli. Pesan di Telegram @uc_shop_pubg_uc.",
+    keywords: ["top up UC PUBG", "beli UC PUBG Mobile", "top up PUBG via ID", "jual UC PUBG", "top up UC Telegram", "top up UC cepat"],
   },
   about: {
     title: "Beli UC PUBG Mobile online",
-    p1: "UC Shop adalah cara cepat dan hemat untuk top up UC (Unknown Cash) PUBG Mobile. UC dikirim langsung ke akunmu hanya dengan Player ID: tanpa login dan tanpa kata sandi. Gunakan UC untuk Royale Pass, skin, outfit, peti, dan lainnya.",
+    p1: "UC Shop adalah cara cepat dan mudah untuk top up UC (Unknown Cash) PUBG Mobile. UC dikirim langsung ke akunmu hanya dengan Player ID: tanpa login dan tanpa kata sandi. Gunakan UC untuk Royale Pass, skin, outfit, peti, dan lainnya.",
     p2: "Pilih paket dari {min} sampai {max} UC, kirim pesanan lewat Telegram, dan terima UC dalam hitungan menit. Kami melayani pemain di seluruh dunia setiap hari.",
   },
   nav: { packs: "Paket", how: "Cara kerja", faq: "FAQ", contact: "Kontak", language: "Bahasa" },
@@ -16,7 +16,7 @@ const id: Dictionary = {
     badge: "Online sekarang · pengiriman cepat",
     titleTop: "Top up",
     titleAccent: "UC PUBG Mobile",
-    subtitle: "Top up UC murah, cepat, dan aman lewat Player ID. Pilih paket, chat kami di Telegram, beres.",
+    subtitle: "Top up UC cepat dan aman lewat Player ID. Pilih paket, chat kami di Telegram, beres.",
     buyNow: "Beli UC sekarang",
   },
   perks: [

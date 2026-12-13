@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const fr: Dictionary = {
   meta: {
-    title: "Acheter des UC PUBG Mobile pas cher | UC Shop",
-    description: "Achetez des UC PUBG Mobile pas cher et en sécurité avec votre ID joueur. Recharge en 5 à 15 minutes, sans mot de passe. Commandez sur Telegram @uc_shop_pubg_uc.",
-    keywords: ["acheter UC PUBG Mobile", "recharge UC PUBG", "UC pas cher", "UC PUBG par ID", "boutique UC PUBG", "acheter UC Telegram"],
+    title: "Acheter des UC PUBG Mobile vite et en sécurité | UC Shop",
+    description: "Achetez des UC PUBG Mobile rapidement et en sécurité avec votre ID joueur. Recharge en 5 à 15 minutes, sans mot de passe, avec un vrai support. Commandez sur Telegram @uc_shop_pubg_uc.",
+    keywords: ["acheter UC PUBG Mobile", "recharge UC PUBG", "UC PUBG par ID", "boutique UC PUBG", "acheter UC Telegram", "recharge UC rapide"],
   },
   about: {
     title: "Acheter des UC PUBG Mobile en ligne",
-    p1: "UC Shop est un moyen rapide et économique d'acheter des UC (Unknown Cash) pour PUBG Mobile. Nous rechargeons les UC directement sur votre compte avec votre seul ID joueur : sans connexion et sans mot de passe. Utilisez vos UC pour le Royale Pass, les skins, les tenues, les caisses et plus encore.",
+    p1: "UC Shop est un moyen rapide et simple d'acheter des UC (Unknown Cash) pour PUBG Mobile. Nous rechargeons les UC directement sur votre compte avec votre seul ID joueur : sans connexion et sans mot de passe. Utilisez vos UC pour le Royale Pass, les skins, les tenues, les caisses et plus encore.",
     p2: "Choisissez un pack de {min} à {max} UC, envoyez votre commande sur Telegram et recevez vos UC en quelques minutes. Nous servons les joueurs du monde entier, tous les jours.",
   },
   nav: { packs: "Packs", how: "Comment ça marche", faq: "FAQ", contact: "Contact", language: "Langue" },
@@ -17,7 +17,7 @@ const fr: Dictionary = {
     titleTop: "Rechargez",
     titleAccent: "vos UC PUBG Mobile",
     subtitle:
-      "Recharges d'UC pas chères, rapides et sûres par ID joueur. Choisissez un pack, écrivez-nous sur Telegram, c'est tout.",
+      "Recharges d'UC rapides et sûres par ID joueur. Choisissez un pack, écrivez-nous sur Telegram, c'est tout.",
     buyNow: "Acheter des UC",
   },
   perks: [

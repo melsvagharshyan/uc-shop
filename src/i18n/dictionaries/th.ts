@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const th: Dictionary = {
   meta: {
-    title: "เติม UC PUBG Mobile ราคาถูก ได้ไว | UC Shop",
-    description: "เติม UC PUBG Mobile ราคาถูกและปลอดภัยด้วย Player ID ได้รับภายใน 5–15 นาที ไม่ต้องใช้รหัสผ่าน สั่งซื้อทาง Telegram @uc_shop_pubg_uc",
-    keywords: ["เติม UC PUBG", "เติมยูซี PUBG", "ซื้อ UC PUBG ราคาถูก", "เติม PUBG ด้วย ID", "ร้านเติม UC", "เติม UC ผ่าน Telegram"],
+    title: "เติม UC PUBG Mobile ได้ไว ปลอดภัย | UC Shop",
+    description: "เติม UC PUBG Mobile รวดเร็วและปลอดภัยด้วย Player ID ได้รับภายใน 5–15 นาที ไม่ต้องใช้รหัสผ่าน มีแอดมินดูแล สั่งซื้อทาง Telegram @uc_shop_pubg_uc",
+    keywords: ["เติม UC PUBG", "เติมยูซี PUBG", "ซื้อ UC PUBG", "เติม PUBG ด้วย ID", "ร้านเติม UC", "เติม UC ผ่าน Telegram"],
   },
   about: {
     title: "ซื้อ UC PUBG Mobile ออนไลน์",
-    p1: "UC Shop คือช่องทางที่รวดเร็วและคุ้มค่าในการเติม UC (Unknown Cash) ของ PUBG Mobile เราเติม UC เข้าบัญชีของคุณโดยตรงด้วย Player ID เท่านั้น ไม่ต้องล็อกอินและไม่ต้องใช้รหัสผ่าน ใช้ UC ซื้อ Royale Pass สกิน ชุด กล่อง และอื่น ๆ อีกมากมาย",
+    p1: "UC Shop คือช่องทางที่รวดเร็วและสะดวกในการเติม UC (Unknown Cash) ของ PUBG Mobile เราเติม UC เข้าบัญชีของคุณโดยตรงด้วย Player ID เท่านั้น ไม่ต้องล็อกอินและไม่ต้องใช้รหัสผ่าน ใช้ UC ซื้อ Royale Pass สกิน ชุด กล่อง และอื่น ๆ อีกมากมาย",
     p2: "เลือกแพ็กเกจตั้งแต่ {min} ถึง {max} UC ส่งออเดอร์ทาง Telegram แล้วรับ UC ภายในไม่กี่นาที เราให้บริการผู้เล่นทั่วโลกทุกวัน",
   },
   nav: { packs: "แพ็กเกจ", how: "วิธีสั่งซื้อ", faq: "คำถามที่พบบ่อย", contact: "ติดต่อ", language: "ภาษา" },
@@ -16,7 +16,7 @@ const th: Dictionary = {
     badge: "ออนไลน์อยู่ · ส่งไว",
     titleTop: "เติม",
     titleAccent: "UC PUBG Mobile",
-    subtitle: "เติม UC ราคาถูก รวดเร็ว ปลอดภัย ด้วย Player ID เลือกแพ็กเกจ ทักเราใน Telegram ก็เสร็จเรียบร้อย",
+    subtitle: "เติม UC รวดเร็ว ปลอดภัย ด้วย Player ID เลือกแพ็กเกจ ทักเราใน Telegram ก็เสร็จเรียบร้อย",
     buyNow: "ซื้อ UC เลย",
   },
   perks: [

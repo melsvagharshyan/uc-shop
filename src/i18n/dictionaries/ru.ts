@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const ru: Dictionary = {
   meta: {
-    title: "Купить UC PUBG Mobile дёшево и быстро | UC Shop",
-    description: "Купить UC для PUBG Mobile дёшево и безопасно по Player ID. Пополнение UC за 5–15 минут без пароля. Заказ в Telegram @uc_shop_pubg_uc.",
-    keywords: ["купить UC PUBG Mobile", "пополнить UC PUBG", "донат PUBG Mobile", "UC дешево", "UC по ID", "купить UC в Telegram"],
+    title: "Купить UC PUBG Mobile быстро и безопасно | UC Shop",
+    description: "Купить UC для PUBG Mobile быстро и безопасно по Player ID. Пополнение UC за 5–15 минут без пароля, живая поддержка. Заказ в Telegram @uc_shop_pubg_uc.",
+    keywords: ["купить UC PUBG Mobile", "пополнить UC PUBG", "донат PUBG Mobile", "UC по ID", "купить UC в Telegram", "UC быстро"],
   },
   about: {
     title: "Купить UC для PUBG Mobile онлайн",
-    p1: "UC Shop — быстрый и выгодный способ купить UC (Unknown Cash) для PUBG Mobile. Пополняем UC прямо на аккаунт только по Player ID: без входа и без пароля. Тратьте UC на Royale Pass, скины, костюмы, ящики и многое другое.",
+    p1: "UC Shop — быстрый и удобный способ купить UC (Unknown Cash) для PUBG Mobile. Пополняем UC прямо на аккаунт только по Player ID: без входа и без пароля. Тратьте UC на Royale Pass, скины, костюмы, ящики и многое другое.",
     p2: "Выберите пакет от {min} до {max} UC, отправьте заказ в Telegram и получите UC за несколько минут. Работаем с игроками по всему миру каждый день.",
   },
   nav: { packs: "Пакеты", how: "Как это работает", faq: "Вопросы", contact: "Связаться", language: "Язык" },
@@ -17,7 +17,7 @@ const ru: Dictionary = {
     titleTop: "Пополни",
     titleAccent: "UC в PUBG Mobile",
     subtitle:
-      "Дёшево, быстро и безопасно: пополнение UC по Player ID. Выберите пакет, напишите нам в Telegram, и готово.",
+      "Быстро и безопасно: пополнение UC по Player ID. Выберите пакет, напишите нам в Telegram, и готово.",
     buyNow: "Купить UC",
   },
   perks: [

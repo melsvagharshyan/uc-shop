@@ -13,14 +13,14 @@ export type UcPack = {
   tag?: "popular" | "bestValue"; // label text comes from the translations
 };
 
-// Prices are placeholders: change them to your real prices.
+// Selling prices shown on the site.
 export const PACKS: UcPack[] = [
-  { id: "60", uc: 60, bonus: 0, price: 0.99 },
-  { id: "325", uc: 300, bonus: 25, price: 4.99 },
-  { id: "660", uc: 600, bonus: 60, price: 9.99, tag: "popular" },
-  { id: "1800", uc: 1500, bonus: 300, price: 24.99 },
-  { id: "3850", uc: 3000, bonus: 850, price: 49.99, tag: "bestValue" },
-  { id: "8100", uc: 6000, bonus: 2100, price: 99.99 },
+  { id: "60", uc: 60, bonus: 0, price: 1.29 },
+  { id: "325", uc: 300, bonus: 25, price: 5.99 },
+  { id: "660", uc: 600, bonus: 60, price: 11.99, tag: "popular" },
+  { id: "1800", uc: 1500, bonus: 300, price: 29.99 },
+  { id: "3850", uc: 3000, bonus: 850, price: 59.99 },
+  { id: "8100", uc: 6000, bonus: 2100, price: 114.99, tag: "bestValue" },
 ];
 
 // ─── Recent orders (shown in the scrolling "Recent top-ups" list) ────────

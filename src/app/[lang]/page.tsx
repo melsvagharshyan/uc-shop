@@ -1,5 +1,6 @@
 import Image from "next/image";
 import PackPicker from "@/components/PackPicker";
+import Embers from "@/components/Embers";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import RecentOrders from "@/components/RecentOrders";
 import { TelegramIcon, UcCoin } from "@/components/icons";
@@ -12,17 +13,19 @@ import { PACKS, RECENT_ORDERS, TELEGRAM_URL, TELEGRAM_USERNAME } from "@/lib/sho
 /*
  * Real PUBG Mobile images: drop them into public/images/ with these names
  * (.webp, .png, .jpg, .jpeg or .avif all work). Missing ones fall back to gradients.
- *   bg         – full-page background, shown blurred
- *   hero       – wide key art behind the top banner
- *   character  – a character cut-out with a TRANSPARENT background (.png/.webp)
- *   banner     – wide image behind the "Recent top-ups" section
+ *   hero       – wide key art behind the top banner (the main image)
+ *   bg         – full-page background, shown blurred (uses hero if missing)
+ *   banner     – wide image behind "Recent top-ups" (uses hero if missing)
+ *   character  – optional cut-out with a TRANSPARENT background (.png/.webp)
  */
 function getImages() {
+  const hero = findImage("hero");
   return {
-    bg: findImage("bg"),
-    hero: findImage("hero"),
+    hero,
+    bg: findImage("bg") ?? hero,
+    banner: findImage("banner") ?? hero,
+    bannerIsHero: !findImage("banner") && !!hero,
     character: findImage("character"),
-    banner: findImage("banner"),
   };
 }
 
@@ -37,7 +40,7 @@ export default async function Home() {
       {/* Page background */}
       <div className="page-bg fixed inset-0 -z-20 overflow-hidden">
         {images.bg && (
-          <Image src={images.bg} alt="" fill sizes="100vw" className="scale-110 object-cover blur-md saturate-125" />
+          <Image src={images.bg} alt="" fill sizes="100vw" className="scale-110 object-cover opacity-70 blur-2xl saturate-150" />
         )}
       </div>
       <div className="fixed inset-0 -z-10 bg-gradient-to-b from-black/40 via-[#0b0f17]/80 to-[#0b0f17]" />
@@ -74,9 +77,9 @@ export default async function Home() {
       </header>
 
       <main className="mx-auto max-w-6xl px-4 sm:px-6">
-        {/* Hero */}
-        <section className="relative mt-6 overflow-hidden rounded-[2rem] sm:mt-10">
-          <div className="hero-bg absolute inset-0">
+        {/* Hero: artwork on the left, text on the right (desktop); text at the bottom (phones) */}
+        <section className="relative mt-6 flex min-h-[700px] overflow-hidden rounded-[2rem] shadow-[0_30px_80px_-30px_rgba(245,166,35,.45)] ring-1 ring-white/10 sm:mt-10 md:min-h-[580px]">
+          <div className="hero-bg absolute inset-0 overflow-hidden">
             {images.hero && (
               <Image
                 src={images.hero}
@@ -84,26 +87,30 @@ export default async function Home() {
                 fill
                 preload
                 sizes="(min-width: 1152px) 1152px, 100vw"
-                className="object-cover"
+                className="hero-img object-cover object-[34%_top] md:object-center"
               />
             )}
           </div>
-          <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/50 to-transparent rtl:bg-gradient-to-l" />
-          <div className="relative grid items-center gap-8 px-6 py-14 sm:px-12 sm:py-20 md:grid-cols-[1.2fr_1fr]">
-            <div>
+          {/* darken behind the text so it stays readable */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/55 via-45% to-transparent md:bg-gradient-to-l md:from-black/90 md:via-black/60 md:to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-amber-600/25 to-transparent" />
+          <Embers />
+          <div className="relative flex w-full items-end px-6 pb-10 pt-48 sm:px-12 md:items-center md:py-16">
+            <div className="w-full md:ml-auto md:max-w-[50%]">
               <span className="glass inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-medium text-amber-200 sm:text-sm">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
                 {t.hero.badge}
               </span>
-              <h1 className="font-display mt-5 text-5xl font-bold uppercase leading-[0.95] text-white sm:text-7xl">
+              <h1 className="font-display mt-5 text-5xl font-bold uppercase leading-[0.95] text-white drop-shadow-[0_4px_20px_rgba(0,0,0,.6)] sm:text-7xl">
                 {t.hero.titleTop} <br />
                 <span className="text-gold">{t.hero.titleAccent}</span>
               </h1>
-              <p className="mt-5 max-w-md text-lg text-white/75">
+              <p className="mt-5 max-w-md text-lg text-white/85 drop-shadow-[0_2px_10px_rgba(0,0,0,.7)]">
                 {t.hero.subtitle}
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href="#packs" className="btn-gold rounded-2xl px-7 py-4 text-lg font-bold">
+                <a href="#packs" className="btn-gold btn-pulse flex items-center gap-2 rounded-2xl px-7 py-4 text-lg font-bold">
+                  <UcCoin className="h-6 w-6" />
                   {t.hero.buyNow}
                 </a>
                 <a
@@ -116,14 +123,9 @@ export default async function Home() {
                 </a>
               </div>
             </div>
-            <div className="relative hidden h-72 md:block">
-              <UcCoin className="float absolute end-16 top-0 h-44 w-44 drop-shadow-[0_20px_40px_rgba(251,191,36,.45)]" />
-              <UcCoin className="float-delay absolute bottom-0 end-48 h-24 w-24 opacity-90 blur-[1px]" />
-              <UcCoin className="float absolute bottom-10 end-0 h-16 w-16 opacity-80 blur-[2px]" />
-            </div>
           </div>
           {images.character && (
-            <div className="pointer-events-none absolute -bottom-2 end-0 h-[85%] w-[60%] opacity-40 md:end-6 md:h-[105%] md:w-[42%] md:opacity-100">
+            <div className="pointer-events-none absolute -bottom-2 left-0 h-[70%] w-[60%] opacity-60 md:left-6 md:h-[100%] md:w-[42%] md:opacity-100">
               <Image
                 src={images.character}
                 alt=""
@@ -163,10 +165,17 @@ export default async function Home() {
             <div className="relative overflow-hidden rounded-[2rem]">
               <div className="hero-bg absolute inset-0">
                 {images.banner && (
-                  <Image src={images.banner} alt="" fill sizes="100vw" className="object-cover" />
+                  <Image
+                    src={images.banner}
+                    alt=""
+                    fill
+                    sizes="100vw"
+                    // when reusing the hero art, zoom in on the golden car for variety
+                    className={images.bannerIsHero ? "origin-right scale-[1.7] object-cover object-right" : "object-cover"}
+                  />
                 )}
               </div>
-              <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" />
+              <div className="absolute inset-0 bg-black/55 backdrop-blur-[2px]" />
               <div className="relative grid items-center gap-8 p-6 sm:p-10 md:grid-cols-2">
                 <div>
                   <span className="glass inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-medium text-emerald-300 sm:text-sm">

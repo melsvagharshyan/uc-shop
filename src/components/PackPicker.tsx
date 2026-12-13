@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { CURRENCY, PACKS, telegramOrderLink, type UcPack } from "@/lib/shop";
 import type { Dictionary } from "@/i18n/dictionaries/en";
+import Airdrop from "./Airdrop";
 import { TelegramIcon, UcCoin } from "./icons";
 
 const fill = (text: string, values: Record<string, string>) =>
@@ -41,6 +42,70 @@ function CoinStack({ tier }: { tier: number }) {
   );
 }
 
+// Cards tilt toward the mouse and a soft light follows it (mouse only,
+// and never for people who turned on "reduce motion").
+function tilt(e: React.PointerEvent<HTMLElement>) {
+  if (e.pointerType !== "mouse") return;
+  if (!window.matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches) return;
+  const el = e.currentTarget;
+  const r = el.getBoundingClientRect();
+  const x = (e.clientX - r.left) / r.width;
+  const y = (e.clientY - r.top) / r.height;
+  el.style.setProperty("--ry", `${(x - 0.5) * 12}deg`);
+  el.style.setProperty("--rx", `${(0.5 - y) * 12}deg`);
+  el.style.setProperty("--mx", `${x * 100}%`);
+  el.style.setProperty("--my", `${y * 100}%`);
+}
+
+function untilt(e: React.PointerEvent<HTMLElement>) {
+  e.currentTarget.style.setProperty("--rx", "0deg");
+  e.currentTarget.style.setProperty("--ry", "0deg");
+}
+
+// UC amounts count up from 0 the first time the packs scroll into view.
+// The page is first rendered with the real numbers (good for search engines).
+function useCountUp() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [progress, setProgress] = useState(1);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !("IntersectionObserver" in window)) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    let frame = 0;
+    let first = true;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        const visible = entry.intersectionRatio >= 0.25;
+        if (first) {
+          first = false;
+          if (visible) return observer.disconnect(); // already on screen: no animation
+          return setProgress(0);
+        }
+        if (!visible) return;
+        observer.disconnect();
+        const start = performance.now();
+        const tick = (now: number) => {
+          const p = Math.min((now - start) / 1100, 1);
+          setProgress(1 - Math.pow(1 - p, 3));
+          if (p < 1) frame = requestAnimationFrame(tick);
+        };
+        frame = requestAnimationFrame(tick);
+      },
+      { threshold: [0, 0.25] },
+    );
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+    };
+  }, []);
+
+  const count = (n: number) => Math.round(n * progress).toLocaleString("en-US");
+  return { ref, count };
+}
+
 export default function PackPicker({
   t,
   languageName,
@@ -50,10 +115,11 @@ export default function PackPicker({
 }) {
   const [selected, setSelected] = useState<UcPack | undefined>(PACKS[2]);
   const [playerId, setPlayerId] = useState("");
+  const { ref: gridRef, count } = useCountUp();
 
   return (
     <>
-      <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
+      <div ref={gridRef} className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
         {PACKS.map((pack, i) => {
           const active = selected?.id === pack.id;
           return (
@@ -61,8 +127,10 @@ export default function PackPicker({
               key={pack.id}
               type="button"
               onClick={() => setSelected(pack)}
+              onPointerMove={tilt}
+              onPointerLeave={untilt}
               aria-pressed={active}
-              className={`group glass relative overflow-hidden rounded-3xl p-4 text-start transition-all duration-300 hover:-translate-y-1 sm:p-6 ${
+              className={`pack-card group glass relative overflow-hidden rounded-3xl p-4 text-start hover:-translate-y-1 sm:p-6 ${
                 active
                   ? "ring-2 ring-amber-400 shadow-[0_0_40px_-8px_rgba(251,191,36,.6)]"
                   : "hover:ring-1 hover:ring-white/30"
@@ -78,14 +146,16 @@ export default function PackPicker({
                   active ? "bg-amber-400/40 opacity-100" : "bg-amber-400/20 opacity-0 group-hover:opacity-100"
                 }`}
               />
+              <div className="pack-shine pointer-events-none absolute inset-0" />
+              {active && <Airdrop className="absolute start-2 top-2 z-10 h-[72px] w-[52px] sm:start-3 sm:h-24 sm:w-[68px]" />}
               <CoinStack tier={i} />
               <div className="relative mt-3">
-                <div className="font-display text-2xl font-bold leading-none text-white sm:text-3xl">
-                  {pack.uc.toLocaleString("en-US")}
+                <div className="font-display text-2xl font-bold leading-none text-white tabular-nums sm:text-3xl">
+                  {count(pack.uc)}
                   <span className="ms-1 text-base text-amber-300 sm:text-lg">UC</span>
                 </div>
                 <div className="mt-1 h-5 text-xs font-semibold text-emerald-300 sm:text-sm">
-                  {pack.bonus > 0 && fill(t.bonus, { n: pack.bonus.toLocaleString("en-US") })}
+                  {pack.bonus > 0 && fill(t.bonus, { n: count(pack.bonus) })}
                 </div>
                 <div className="mt-3 flex items-center justify-between">
                   <span className="text-lg font-bold text-white sm:text-xl">
@@ -129,7 +199,7 @@ export default function PackPicker({
             href={telegramOrderLink(selected, playerId, languageName)}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-gold flex items-center justify-center gap-3 rounded-2xl px-6 py-4 text-lg font-bold md:min-w-[300px]"
+            className="btn-gold btn-pulse flex items-center justify-center gap-3 rounded-2xl px-6 py-4 text-lg font-bold md:min-w-[300px]"
           >
             <TelegramIcon className="h-6 w-6" />
             {selected ? (

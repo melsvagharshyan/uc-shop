@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const zhTW: Dictionary = {
   meta: {
-    title: "絕地求生M PUBG MOBILE UC 儲值：便宜又快速 | UC Shop",
-    description: "憑玩家 ID 便宜又安全地購買 PUBG MOBILE（絕地求生M）UC。5–15 分鐘到帳，不需密碼。透過 Telegram 下單：@uc_shop_pubg_uc。",
-    keywords: ["絕地求生M UC 儲值", "PUBG Mobile UC 儲值", "便宜 UC", "玩家 ID 儲值", "UC 商店", "Telegram 買 UC"],
+    title: "絕地求生M PUBG MOBILE UC 儲值：快速又安全 | UC Shop",
+    description: "憑玩家 ID 快速又安全地購買 PUBG MOBILE（絕地求生M）UC。5–15 分鐘到帳，不需密碼，真人客服。透過 Telegram 下單：@uc_shop_pubg_uc。",
+    keywords: ["絕地求生M UC 儲值", "PUBG Mobile UC 儲值", "玩家 ID 儲值", "UC 商店", "Telegram 買 UC", "UC 快速到帳"],
   },
   about: {
     title: "線上購買 PUBG MOBILE UC",
-    p1: "UC Shop 是購買 PUBG MOBILE：絕地求生M UC 的快速又划算的方式。只要玩家 ID 就能直接為你的帳號儲值 UC：不需登入，也不需密碼。UC 可用於 Royale Pass、造型、服裝、箱子等。",
+    p1: "UC Shop 是購買 PUBG MOBILE：絕地求生M UC 的快速又方便的方式。只要玩家 ID 就能直接為你的帳號儲值 UC：不需登入，也不需密碼。UC 可用於 Royale Pass、造型、服裝、箱子等。",
     p2: "選擇 {min} 至 {max} UC 的方案，透過 Telegram 傳送訂單，幾分鐘內就會到帳。我們每天為全球玩家服務。",
   },
   nav: { packs: "方案", how: "購買流程", faq: "常見問題", contact: "聯絡我們", language: "語言" },
@@ -16,7 +16,7 @@ const zhTW: Dictionary = {
     badge: "線上中 · 快速到帳",
     titleTop: "儲值",
     titleAccent: "PUBG Mobile UC",
-    subtitle: "憑玩家 ID 儲值 UC，便宜、快速、安全。選擇方案，在 Telegram 傳訊息給我們，就完成了。",
+    subtitle: "憑玩家 ID 儲值 UC，快速、安全。選擇方案，在 Telegram 傳訊息給我們，就完成了。",
     buyNow: "立即購買 UC",
   },
   perks: [

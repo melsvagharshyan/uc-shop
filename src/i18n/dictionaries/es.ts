@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const es: Dictionary = {
   meta: {
-    title: "Comprar UC PUBG Mobile Barato y Rápido | UC Shop",
-    description: "Compra UC de PUBG Mobile barato y seguro con tu ID de jugador. Recarga en 5–15 minutos, sin contraseña. Pide por Telegram @uc_shop_pubg_uc.",
-    keywords: ["comprar UC PUBG Mobile", "recargar UC PUBG", "UC barato", "UC PUBG por ID", "tienda de UC PUBG", "comprar UC Telegram"],
+    title: "Comprar UC PUBG Mobile Rápido y Seguro | UC Shop",
+    description: "Compra UC de PUBG Mobile rápido y seguro con tu ID de jugador. Recarga en 5–15 minutos, sin contraseña y con soporte real. Pide por Telegram @uc_shop_pubg_uc.",
+    keywords: ["comprar UC PUBG Mobile", "recargar UC PUBG", "UC PUBG por ID", "tienda de UC PUBG", "comprar UC Telegram", "recarga UC rápida"],
   },
   about: {
     title: "Comprar UC de PUBG Mobile en línea",
-    p1: "UC Shop es una forma rápida y económica de comprar UC (Unknown Cash) de PUBG Mobile. Recargamos los UC directo a tu cuenta solo con tu ID de jugador: sin iniciar sesión y sin contraseña. Usa los UC en el Royale Pass, skins, atuendos, cajas y mucho más.",
+    p1: "UC Shop es una forma rápida y sencilla de comprar UC (Unknown Cash) de PUBG Mobile. Recargamos los UC directo a tu cuenta solo con tu ID de jugador: sin iniciar sesión y sin contraseña. Usa los UC en el Royale Pass, skins, atuendos, cajas y mucho más.",
     p2: "Elige un paquete de {min} a {max} UC, envía tu pedido por Telegram y recibe tus UC en minutos. Atendemos a jugadores de toda Latinoamérica y el mundo, todos los días.",
   },
   nav: { packs: "Paquetes", how: "Cómo funciona", faq: "Preguntas", contact: "Contacto", language: "Idioma" },
@@ -17,7 +17,7 @@ const es: Dictionary = {
     titleTop: "Recarga",
     titleAccent: "UC de PUBG Mobile",
     subtitle:
-      "Recargas de UC baratas, rápidas y seguras con tu ID de jugador. Elige un paquete, escríbenos por Telegram y listo.",
+      "Recargas de UC rápidas y seguras con tu ID de jugador. Elige un paquete, escríbenos por Telegram y listo.",
     buyNow: "Comprar UC",
   },
   perks: [

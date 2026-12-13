@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const tr: Dictionary = {
   meta: {
-    title: "PUBG Mobile UC Satın Al: Ucuz ve Hızlı | UC Shop",
-    description: "PUBG Mobile UC'yi oyuncu ID'si ile ucuz ve güvenli satın alın. 5–15 dakikada yükleme, şifre gerekmez. Telegram'dan sipariş: @uc_shop_pubg_uc.",
-    keywords: ["PUBG Mobile UC satın al", "ucuz UC", "PUBG UC yükle", "ID ile UC yükleme", "UC satış", "Telegram UC"],
+    title: "PUBG Mobile UC Satın Al: Hızlı ve Güvenli | UC Shop",
+    description: "PUBG Mobile UC'yi oyuncu ID'si ile hızlı ve güvenli satın alın. 5–15 dakikada yükleme, şifre gerekmez, gerçek destek. Telegram'dan sipariş: @uc_shop_pubg_uc.",
+    keywords: ["PUBG Mobile UC satın al", "PUBG UC yükle", "ID ile UC yükleme", "UC satış", "Telegram UC", "hızlı UC yükleme"],
   },
   about: {
     title: "Online PUBG Mobile UC satın al",
-    p1: "UC Shop, PUBG Mobile UC (Unknown Cash) satın almanın hızlı ve uygun yoludur. UC'yi sadece oyuncu ID'n ile doğrudan hesabına yüklüyoruz: giriş yok, şifre yok. UC'leri Royale Pass, kostümler, kıyafetler, sandıklar ve daha fazlası için kullan.",
+    p1: "UC Shop, PUBG Mobile UC (Unknown Cash) satın almanın hızlı ve kolay yoludur. UC'yi sadece oyuncu ID'n ile doğrudan hesabına yüklüyoruz: giriş yok, şifre yok. UC'leri Royale Pass, kostümler, kıyafetler, sandıklar ve daha fazlası için kullan.",
     p2: "{min} ile {max} UC arasında bir paket seç, siparişini Telegram'dan gönder ve UC'ni dakikalar içinde al. Her gün dünyanın her yerindeki oyunculara hizmet veriyoruz.",
   },
   nav: { packs: "Paketler", how: "Nasıl çalışır", faq: "SSS", contact: "İletişim", language: "Dil" },
@@ -17,7 +17,7 @@ const tr: Dictionary = {
     titleTop: "Yükle",
     titleAccent: "PUBG Mobile UC",
     subtitle:
-      "Oyuncu ID'si ile ucuz, hızlı ve güvenli UC yükleme. Paketini seç, bize Telegram'dan yaz, işlem tamam.",
+      "Oyuncu ID'si ile hızlı ve güvenli UC yükleme. Paketini seç, bize Telegram'dan yaz, işlem tamam.",
     buyNow: "Hemen UC al",
   },
   perks: [

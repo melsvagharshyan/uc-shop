@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const ms: Dictionary = {
   meta: {
-    title: "Top Up UC PUBG Mobile Murah & Pantas | UC Shop",
-    description: "Top up UC PUBG Mobile murah dan selamat melalui Player ID. UC masuk dalam 5–15 minit, tanpa kata laluan. Pesan di Telegram @uc_shop_pubg_uc.",
-    keywords: ["top up UC PUBG murah", "beli UC PUBG Mobile", "reload UC PUBG", "top up UC guna ID", "kedai UC PUBG", "beli UC Telegram"],
+    title: "Top Up UC PUBG Mobile Pantas & Selamat | UC Shop",
+    description: "Top up UC PUBG Mobile dengan pantas dan selamat melalui Player ID. UC masuk dalam 5–15 minit, tanpa kata laluan, dengan sokongan sebenar. Pesan di Telegram @uc_shop_pubg_uc.",
+    keywords: ["top up UC PUBG", "beli UC PUBG Mobile", "reload UC PUBG", "top up UC guna ID", "kedai UC PUBG", "beli UC Telegram"],
   },
   about: {
     title: "Beli UC PUBG Mobile dalam talian",
-    p1: "UC Shop ialah cara pantas dan jimat untuk top up UC (Unknown Cash) PUBG Mobile. Kami hantar UC terus ke akaun anda hanya dengan Player ID: tanpa log masuk dan tanpa kata laluan. Gunakan UC untuk Royale Pass, skin, pakaian, peti dan banyak lagi.",
+    p1: "UC Shop ialah cara pantas dan mudah untuk top up UC (Unknown Cash) PUBG Mobile. Kami hantar UC terus ke akaun anda hanya dengan Player ID: tanpa log masuk dan tanpa kata laluan. Gunakan UC untuk Royale Pass, skin, pakaian, peti dan banyak lagi.",
     p2: "Pilih pakej dari {min} hingga {max} UC, hantar pesanan melalui Telegram dan terima UC dalam beberapa minit. Kami melayan pemain di seluruh dunia setiap hari.",
   },
   nav: { packs: "Pakej", how: "Cara beli", faq: "Soalan lazim", contact: "Hubungi", language: "Bahasa" },
@@ -17,7 +17,7 @@ const ms: Dictionary = {
     titleTop: "Tambah nilai",
     titleAccent: "UC PUBG Mobile",
     subtitle:
-      "Tambah nilai UC murah, pantas dan selamat melalui Player ID. Pilih pakej, mesej kami di Telegram, siap.",
+      "Tambah nilai UC pantas dan selamat melalui Player ID. Pilih pakej, mesej kami di Telegram, siap.",
     buyNow: "Beli UC sekarang",
   },
   perks: [

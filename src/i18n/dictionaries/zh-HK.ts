@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const zhHK: Dictionary = {
   meta: {
-    title: "PUBG Mobile UC 增值：平又快 | UC Shop",
-    description: "憑玩家 ID 平價又安全咁購買 PUBG Mobile UC。5–15 分鐘到賬，唔使密碼。透過 Telegram 落單：@uc_shop_pubg_uc。",
-    keywords: ["PUBG Mobile UC 增值", "絕地求生M UC", "平價 UC", "玩家 ID 增值", "UC 商店", "Telegram 買 UC"],
+    title: "PUBG Mobile UC 增值：快速又安全 | UC Shop",
+    description: "憑玩家 ID 快速又安全咁購買 PUBG Mobile UC。5–15 分鐘到賬，唔使密碼，真人客服。透過 Telegram 落單：@uc_shop_pubg_uc。",
+    keywords: ["PUBG Mobile UC 增值", "絕地求生M UC", "玩家 ID 增值", "UC 商店", "Telegram 買 UC", "UC 快速到賬"],
   },
   about: {
     title: "網上購買 PUBG Mobile UC",
-    p1: "UC Shop 是購買 PUBG Mobile UC 的快捷又抵食之選。只需玩家 ID 就可以直接為你的帳戶增值 UC：唔使登入，唔使密碼。UC 可用於 Royale Pass、造型、服裝、箱子等等。",
+    p1: "UC Shop 是購買 PUBG Mobile UC 的快捷又方便之選。只需玩家 ID 就可以直接為你的帳戶增值 UC：唔使登入，唔使密碼。UC 可用於 Royale Pass、造型、服裝、箱子等等。",
     p2: "揀選 {min} 至 {max} UC 的套餐，透過 Telegram 傳送訂單，幾分鐘內到賬。我們每日為全球玩家服務。",
   },
   nav: { packs: "套餐", how: "購買流程", faq: "常見問題", contact: "聯絡我們", language: "語言" },
@@ -16,7 +16,7 @@ const zhHK: Dictionary = {
     badge: "在線 · 極速到賬",
     titleTop: "增值",
     titleAccent: "PUBG Mobile UC",
-    subtitle: "憑玩家 ID 增值 UC，平、快、安全。揀選套餐，喺 Telegram 搵我們，就搞掂。",
+    subtitle: "憑玩家 ID 增值 UC，快、安全。揀選套餐，喺 Telegram 搵我們，就搞掂。",
     buyNow: "立即購買 UC",
   },
   perks: [

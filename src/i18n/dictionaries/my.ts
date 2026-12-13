@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const my: Dictionary = {
   meta: {
-    title: "PUBG Mobile UC စျေးသက်သာစွာ မြန်မြန်ဖြည့် | UC Shop",
-    description: "Player ID ဖြင့် PUBG Mobile UC ကို စျေးသက်သာပြီး လုံခြုံစွာ ဝယ်ပါ။ ၅–၁၅ မိနစ်အတွင်း ရောက်ရှိ၊ စကားဝှက်မလို။ Telegram @uc_shop_pubg_uc မှ မှာယူပါ။",
-    keywords: ["PUBG UC ဖြည့်", "UC ဝယ်", "PUBG Mobile UC စျေးသက်သာ", "ID ဖြင့် UC ဖြည့်", "UC ဆိုင်", "Telegram UC"],
+    title: "PUBG Mobile UC မြန်မြန်ဆန်ဆန် လုံခြုံစွာ ဖြည့် | UC Shop",
+    description: "Player ID ဖြင့် PUBG Mobile UC ကို မြန်ဆန်ပြီး လုံခြုံစွာ ဝယ်ပါ။ ၅–၁၅ မိနစ်အတွင်း ရောက်ရှိ၊ စကားဝှက်မလို၊ လူကိုယ်တိုင် ကူညီပေးသည်။ Telegram @uc_shop_pubg_uc မှ မှာယူပါ။",
+    keywords: ["PUBG UC ဖြည့်", "UC ဝယ်", "PUBG Mobile UC", "ID ဖြင့် UC ဖြည့်", "UC ဆိုင်", "Telegram UC"],
   },
   about: {
     title: "PUBG Mobile UC ကို အွန်လိုင်းမှ ဝယ်ယူပါ",
-    p1: "UC Shop သည် PUBG Mobile UC (Unknown Cash) ကို မြန်ဆန်ပြီး တန်တန်ဆာဆာ ဝယ်ယူနိုင်သော နေရာဖြစ်သည်။ Player ID တစ်ခုတည်းဖြင့် သင့်အကောင့်ထဲသို့ UC ကို တိုက်ရိုက်ဖြည့်ပေးသည်- လော့ဂ်အင်မလို၊ စကားဝှက်မလို။ UC ကို Royale Pass၊ စကင်များ၊ ဝတ်စုံများ၊ သေတ္တာများ စသည်တို့အတွက် သုံးနိုင်သည်။",
+    p1: "UC Shop သည် PUBG Mobile UC (Unknown Cash) ကို မြန်ဆန်ပြီး လွယ်ကူစွာ ဝယ်ယူနိုင်သော နေရာဖြစ်သည်။ Player ID တစ်ခုတည်းဖြင့် သင့်အကောင့်ထဲသို့ UC ကို တိုက်ရိုက်ဖြည့်ပေးသည်- လော့ဂ်အင်မလို၊ စကားဝှက်မလို။ UC ကို Royale Pass၊ စကင်များ၊ ဝတ်စုံများ၊ သေတ္တာများ စသည်တို့အတွက် သုံးနိုင်သည်။",
     p2: "UC {min} မှ {max} အထိ ပက်ကေ့ချ်ကို ရွေးပါ၊ Telegram မှ အော်ဒါပို့ပါ၊ မိနစ်ပိုင်းအတွင်း UC ရရှိပါမည်။ ကမ္ဘာတစ်ဝှမ်းရှိ ကစားသမားများကို နေ့စဉ် ဝန်ဆောင်မှုပေးပါသည်။",
   },
   nav: { packs: "ပက်ကေ့ချ်များ", how: "ဝယ်ယူပုံ", faq: "မေးလေ့ရှိသောမေးခွန်းများ", contact: "ဆက်သွယ်ရန်", language: "ဘာသာစကား" },
@@ -17,7 +17,7 @@ const my: Dictionary = {
     titleTop: "ဖြည့်ပါ",
     titleAccent: "PUBG Mobile UC",
     subtitle:
-      "Player ID ဖြင့် UC ကို စျေးသက်သာ၊ မြန်ဆန်ပြီး လုံခြုံစွာ ဖြည့်ပါ။ ပက်ကေ့ချ်ရွေးပြီး Telegram မှ ကျွန်ုပ်တို့ထံ စာပို့ရုံပါပဲ။",
+      "Player ID ဖြင့် UC ကို မြန်ဆန်ပြီး လုံခြုံစွာ ဖြည့်ပါ။ ပက်ကေ့ချ်ရွေးပြီး Telegram မှ ကျွန်ုပ်တို့ထံ စာပို့ရုံပါပဲ။",
     buyNow: "UC ယခုဝယ်ရန်",
   },
   perks: [

@@ -2,13 +2,13 @@ import type { Dictionary } from "./en";
 
 const uz: Dictionary = {
   meta: {
-    title: "PUBG Mobile UC sotib olish: arzon va tez | UC Shop",
-    description: "PUBG Mobile UC’ni o‘yinchi ID orqali arzon va xavfsiz sotib oling. 5–15 daqiqada, parolsiz. Telegram orqali buyurtma: @uc_shop_pubg_uc.",
-    keywords: ["PUBG Mobile UC sotib olish", "arzon UC", "UC donat", "ID orqali UC", "UC do‘kon", "Telegram UC"],
+    title: "PUBG Mobile UC sotib olish: tez va xavfsiz | UC Shop",
+    description: "PUBG Mobile UC’ni o‘yinchi ID orqali tez va xavfsiz sotib oling. 5–15 daqiqada, parolsiz, haqiqiy yordam bilan. Telegram orqali buyurtma: @uc_shop_pubg_uc.",
+    keywords: ["PUBG Mobile UC sotib olish", "UC donat", "ID orqali UC", "UC do‘kon", "Telegram UC", "tez UC to‘ldirish"],
   },
   about: {
     title: "PUBG Mobile UC’ni onlayn sotib oling",
-    p1: "UC Shop — PUBG Mobile UC (Unknown Cash) sotib olishning tez va arzon usuli. UC’ni faqat o‘yinchi ID orqali to‘g‘ridan-to‘g‘ri hisobingizga tushiramiz: kirish ham, parol ham kerak emas. UC’ni Royale Pass, skinlar, kiyimlar, qutilar va boshqalarga sarflang.",
+    p1: "UC Shop — PUBG Mobile UC (Unknown Cash) sotib olishning tez va qulay usuli. UC’ni faqat o‘yinchi ID orqali to‘g‘ridan-to‘g‘ri hisobingizga tushiramiz: kirish ham, parol ham kerak emas. UC’ni Royale Pass, skinlar, kiyimlar, qutilar va boshqalarga sarflang.",
     p2: "{min} dan {max} UC gacha paketni tanlang, buyurtmani Telegram orqali yuboring va UC’ni bir necha daqiqada oling. Har kuni butun dunyodagi o‘yinchilarga xizmat ko‘rsatamiz.",
   },
   nav: { packs: "Paketlar", how: "Qanday ishlaydi", faq: "Savollar", contact: "Aloqa", language: "Til" },
@@ -17,7 +17,7 @@ const uz: Dictionary = {
     titleTop: "To‘ldiring",
     titleAccent: "PUBG Mobile UC",
     subtitle:
-      "O‘yinchi ID orqali arzon, tez va xavfsiz UC to‘ldirish. Paketni tanlang, bizga Telegram’da yozing, tamom.",
+      "O‘yinchi ID orqali tez va xavfsiz UC to‘ldirish. Paketni tanlang, bizga Telegram’da yozing, tamom.",
     buyNow: "UC sotib olish",
   },
   perks: [
