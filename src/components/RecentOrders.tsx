@@ -1,6 +1,6 @@
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { formatOrderDate, maskNickname, RECENT_ORDERS, type RecentOrder } from "@/lib/shop";
-import { UcCoin } from "./icons";
+import UcImage from "./UcImage";
 
 const AVATAR_COLORS = [
   "from-amber-400 to-orange-600",
@@ -36,7 +36,7 @@ function Row({
         <div className="text-xs text-white/50">{formatOrderDate(order.date, locale)} · {delivered} ✓</div>
       </div>
       <div className="flex items-center gap-1.5 rounded-xl bg-amber-400/10 px-3 py-1.5 font-display text-lg font-bold text-amber-300">
-        <UcCoin className="h-5 w-5" />
+        <UcImage sizes="28px" className="w-6" />
         {order.uc.toLocaleString("en-US")}
       </div>
     </li>

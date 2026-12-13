@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 const tr: Dictionary = {
   meta: {
     title: "PUBG Mobile UC Satın Al: Hızlı ve Güvenli | UC Shop",
-    description: "PUBG Mobile UC'yi oyuncu ID'si ile hızlı ve güvenli satın alın. 5–15 dakikada yükleme, şifre gerekmez, gerçek destek. Telegram'dan sipariş: @uc_shop_pubg_uc.",
+    description: "PUBG Mobile UC'yi oyuncu ID'si ile hızlı ve güvenli satın alın. 5–15 dakikada yükleme, şifre gerekmez, gerçek destek. Telegram'dan sipariş: @uc_pubg_online.",
     keywords: ["PUBG Mobile UC satın al", "PUBG UC yükle", "ID ile UC yükleme", "UC satış", "Telegram UC", "hızlı UC yükleme"],
   },
   about: {

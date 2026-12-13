@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 const my: Dictionary = {
   meta: {
     title: "PUBG Mobile UC မြန်မြန်ဆန်ဆန် လုံခြုံစွာ ဖြည့် | UC Shop",
-    description: "Player ID ဖြင့် PUBG Mobile UC ကို မြန်ဆန်ပြီး လုံခြုံစွာ ဝယ်ပါ။ ၅–၁၅ မိနစ်အတွင်း ရောက်ရှိ၊ စကားဝှက်မလို၊ လူကိုယ်တိုင် ကူညီပေးသည်။ Telegram @uc_shop_pubg_uc မှ မှာယူပါ။",
+    description: "Player ID ဖြင့် PUBG Mobile UC ကို မြန်ဆန်ပြီး လုံခြုံစွာ ဝယ်ပါ။ ၅–၁၅ မိနစ်အတွင်း ရောက်ရှိ၊ စကားဝှက်မလို၊ လူကိုယ်တိုင် ကူညီပေးသည်။ Telegram @uc_pubg_online မှ မှာယူပါ။",
     keywords: ["PUBG UC ဖြည့်", "UC ဝယ်", "PUBG Mobile UC", "ID ဖြင့် UC ဖြည့်", "UC ဆိုင်", "Telegram UC"],
   },
   about: {

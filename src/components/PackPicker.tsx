@@ -1,43 +1,30 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { CURRENCY, PACKS, telegramOrderLink, type UcPack } from "@/lib/shop";
+import type { LocalPrices } from "@/lib/pricing";
+import { PACKS, telegramOrderLink, type UcPack } from "@/lib/shop";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import Airdrop from "./Airdrop";
-import { TelegramIcon, UcCoin } from "./icons";
+import { TelegramIcon } from "./icons";
+import UcImage from "./UcImage";
 
 const fill = (text: string, values: Record<string, string>) =>
   text.replace(/\{(\w+)\}/g, (_, key) => values[key] ?? "");
 
-// Coins fanned out behind the main coin: [x offset, y offset, rotation]
-const BACK_COINS: [number, number, number][] = [
-  [-26, 8, -20],
-  [26, 8, 20],
-  [-44, 20, -35],
-  [44, 20, 35],
-  [0, -14, 0],
-];
-
-function CoinStack({ tier }: { tier: number }) {
-  const main = 44 + tier * 4; // the main coin grows with the pack size
-  const back = BACK_COINS.slice(0, tier);
+// The UC picture grows with the pack size, with a warm glow behind it.
+// Phones get slightly smaller pictures so they don't touch the labels.
+function UcVisual({ tier }: { tier: number }) {
+  const desktop = 64 + tier * 12; // 64px for the smallest pack … 124px for the biggest
+  const phone = 50 + tier * 9; // 50px … 95px
   return (
-    <div className="relative mx-auto grid h-20 w-32 place-items-center">
+    <div className="relative mx-auto mt-3 grid h-24 w-full place-items-center sm:mt-0 sm:h-28">
+      <div className="absolute h-16 w-24 rounded-full bg-amber-400/25 blur-2xl transition-colors group-hover:bg-amber-400/40 sm:h-20 sm:w-32" />
       <div
-        className="absolute rounded-full bg-amber-400/25 blur-2xl"
-        style={{ width: main + tier * 10, height: main + tier * 10 }}
-      />
-      {back.map(([x, y, r], i) => (
-        <UcCoin
-          key={i}
-          className="absolute h-9 w-9 brightness-75 drop-shadow-[0_4px_8px_rgba(0,0,0,.5)]"
-          style={{ transform: `translate(${x}px, ${y}px) rotate(${r}deg)` }}
-        />
-      ))}
-      <UcCoin
-        className="relative drop-shadow-[0_8px_14px_rgba(0,0,0,.55)] transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-6"
-        style={{ width: main, height: main }}
-      />
+        style={{ "--w": `${desktop}px`, "--w-sm": `${phone}px` } as React.CSSProperties}
+        className="relative w-[var(--w-sm)] transition-transform duration-300 group-hover:-translate-y-1 group-hover:scale-105 sm:w-[var(--w)]"
+      >
+        <UcImage sizes="128px" className="w-full drop-shadow-[0_10px_16px_rgba(0,0,0,.55)]" />
+      </div>
     </div>
   );
 }
@@ -109,9 +96,11 @@ function useCountUp() {
 export default function PackPicker({
   t,
   languageName,
+  prices,
 }: {
   t: Dictionary["packs"];
   languageName: string;
+  prices: LocalPrices;
 }) {
   const [selected, setSelected] = useState<UcPack | undefined>(PACKS[2]);
   const [playerId, setPlayerId] = useState("");
@@ -148,7 +137,7 @@ export default function PackPicker({
               />
               <div className="pack-shine pointer-events-none absolute inset-0" />
               {active && <Airdrop className="absolute start-2 top-2 z-10 h-[72px] w-[52px] sm:start-3 sm:h-24 sm:w-[68px]" />}
-              <CoinStack tier={i} />
+              <UcVisual tier={i} />
               <div className="relative mt-3">
                 <div className="font-display text-2xl font-bold leading-none text-white tabular-nums sm:text-3xl">
                   {count(pack.uc)}
@@ -158,10 +147,7 @@ export default function PackPicker({
                   {pack.bonus > 0 && fill(t.bonus, { n: count(pack.bonus) })}
                 </div>
                 <div className="mt-3 flex items-center justify-between">
-                  <span className="text-lg font-bold text-white sm:text-xl">
-                    {CURRENCY}
-                    {pack.price}
-                  </span>
+                  <bdi className="text-lg font-bold text-white sm:text-xl">{prices.byPack[pack.id].label}</bdi>
                   <span
                     className={`grid h-6 w-6 place-items-center rounded-full border-2 transition-colors ${
                       active ? "border-amber-400 bg-amber-400" : "border-white/30"
@@ -196,7 +182,7 @@ export default function PackPicker({
             />
           </label>
           <a
-            href={telegramOrderLink(selected, playerId, languageName)}
+            href={telegramOrderLink(selected, playerId, languageName, selected && prices.byPack[selected.id].label)}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-gold btn-pulse flex items-center justify-center gap-3 rounded-2xl px-6 py-4 text-lg font-bold md:min-w-[300px]"
@@ -205,10 +191,7 @@ export default function PackPicker({
             {selected ? (
               <>
                 <span>{fill(t.buy, { uc: (selected.uc + selected.bonus).toLocaleString("en-US") })}</span>
-                <span dir="ltr" className="rounded-lg bg-black/10 px-2 py-0.5">
-                  {CURRENCY}
-                  {selected.price}
-                </span>
+                <bdi className="rounded-lg bg-black/10 px-2 py-0.5">{prices.byPack[selected.id].label}</bdi>
               </>
             ) : (
               t.order

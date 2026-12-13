@@ -2,24 +2,25 @@
 // (Its English NA / EU / SA variants share one English version here.)
 // og: Open Graph locale for link previews. hreflang: language codes that
 // tell search engines which version to show to which searchers.
+// currency: prices in this language are shown converted to this currency.
 export const LOCALES = [
-  { code: "en", name: "English", dir: "ltr", og: "en_US", hreflang: ["en"] },
-  { code: "ar", name: "العربية", dir: "rtl", og: "ar_AR", hreflang: ["ar"] },
-  { code: "id", name: "Bahasa Indonesia", dir: "ltr", og: "id_ID", hreflang: ["id"] },
-  { code: "pt-BR", name: "Português (BR)", dir: "ltr", og: "pt_BR", hreflang: ["pt-BR", "pt"] },
-  { code: "th", name: "ไทย", dir: "ltr", og: "th_TH", hreflang: ["th"] },
-  { code: "ru", name: "Русский", dir: "ltr", og: "ru_RU", hreflang: ["ru"] },
-  { code: "es", name: "Español (Latam)", dir: "ltr", og: "es_LA", hreflang: ["es", "es-419"] },
-  { code: "fr", name: "Français", dir: "ltr", og: "fr_FR", hreflang: ["fr"] },
-  { code: "tr", name: "Türkçe", dir: "ltr", og: "tr_TR", hreflang: ["tr"] },
-  { code: "vi", name: "Tiếng Việt", dir: "ltr", og: "vi_VN", hreflang: ["vi"] },
-  { code: "de", name: "Deutsch", dir: "ltr", og: "de_DE", hreflang: ["de"] },
-  { code: "zh-CN", name: "简体中文", dir: "ltr", og: "zh_CN", hreflang: ["zh-CN", "zh-Hans"] },
-  { code: "zh-HK", name: "繁體中文 (香港)", dir: "ltr", og: "zh_HK", hreflang: ["zh-HK", "zh-MO"] },
-  { code: "zh-TW", name: "繁體中文 (台灣)", dir: "ltr", og: "zh_TW", hreflang: ["zh-TW", "zh-Hant"] },
-  { code: "ms", name: "Bahasa Melayu", dir: "ltr", og: "ms_MY", hreflang: ["ms"] },
-  { code: "uz", name: "Oʻzbek", dir: "ltr", og: "uz_UZ", hreflang: ["uz"] },
-  { code: "my", name: "မြန်မာ", dir: "ltr", og: "my_MM", hreflang: ["my"] },
+  { code: "en", name: "English", dir: "ltr", og: "en_US", hreflang: ["en"], currency: "USD" },
+  { code: "ar", name: "العربية", dir: "rtl", og: "ar_AR", hreflang: ["ar"], currency: "SAR" },
+  { code: "id", name: "Bahasa Indonesia", dir: "ltr", og: "id_ID", hreflang: ["id"], currency: "IDR" },
+  { code: "pt-BR", name: "Português (BR)", dir: "ltr", og: "pt_BR", hreflang: ["pt-BR", "pt"], currency: "BRL" },
+  { code: "th", name: "ไทย", dir: "ltr", og: "th_TH", hreflang: ["th"], currency: "THB" },
+  { code: "ru", name: "Русский", dir: "ltr", og: "ru_RU", hreflang: ["ru"], currency: "RUB" },
+  { code: "es", name: "Español (Latam)", dir: "ltr", og: "es_LA", hreflang: ["es", "es-419"], currency: "MXN" },
+  { code: "fr", name: "Français", dir: "ltr", og: "fr_FR", hreflang: ["fr"], currency: "EUR" },
+  { code: "tr", name: "Türkçe", dir: "ltr", og: "tr_TR", hreflang: ["tr"], currency: "TRY" },
+  { code: "vi", name: "Tiếng Việt", dir: "ltr", og: "vi_VN", hreflang: ["vi"], currency: "VND" },
+  { code: "de", name: "Deutsch", dir: "ltr", og: "de_DE", hreflang: ["de"], currency: "EUR" },
+  { code: "zh-CN", name: "简体中文", dir: "ltr", og: "zh_CN", hreflang: ["zh-CN", "zh-Hans"], currency: "CNY" },
+  { code: "zh-HK", name: "繁體中文 (香港)", dir: "ltr", og: "zh_HK", hreflang: ["zh-HK", "zh-MO"], currency: "HKD" },
+  { code: "zh-TW", name: "繁體中文 (台灣)", dir: "ltr", og: "zh_TW", hreflang: ["zh-TW", "zh-Hant"], currency: "TWD" },
+  { code: "ms", name: "Bahasa Melayu", dir: "ltr", og: "ms_MY", hreflang: ["ms"], currency: "MYR" },
+  { code: "uz", name: "Oʻzbek", dir: "ltr", og: "uz_UZ", hreflang: ["uz"], currency: "UZS" },
+  { code: "my", name: "မြန်မာ", dir: "ltr", og: "my_MM", hreflang: ["my"], currency: "MMK" },
 ] as const;
 
 export type Locale = (typeof LOCALES)[number]["code"];

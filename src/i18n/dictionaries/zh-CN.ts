@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 const zhCN: Dictionary = {
   meta: {
     title: "PUBG Mobile UC 充值：快速安全 | UC Shop",
-    description: "凭玩家 ID 快速安全地购买 PUBG Mobile UC。5–15 分钟到账，无需密码，真人客服。通过 Telegram 下单：@uc_shop_pubg_uc。",
+    description: "凭玩家 ID 快速安全地购买 PUBG Mobile UC。5–15 分钟到账，无需密码，真人客服。通过 Telegram 下单：@uc_pubg_online。",
     keywords: ["PUBG Mobile UC 充值", "PUBG 国际服 UC", "玩家 ID 充值 UC", "UC 商店", "Telegram 买 UC", "UC 快速到账"],
   },
   about: {

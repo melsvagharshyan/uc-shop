@@ -16,38 +16,10 @@ export function generateStaticParams() {
   return LOCALES.map(({ code }) => ({ lang: code }));
 }
 
-function Coin({ size: s }: { size: number }) {
-  return (
-    <div
-      style={{
-        width: s,
-        height: s,
-        borderRadius: 999,
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        background: "linear-gradient(135deg, #fff3b0, #f6c443 45%, #b9770e)",
-        boxShadow: "0 30px 80px rgba(251,191,36,.45)",
-      }}
-    >
-      <div
-        style={{
-          width: s * 0.77,
-          height: s * 0.77,
-          borderRadius: 999,
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          background: "linear-gradient(45deg, #c98a12, #ffe17a)",
-          color: "#6b4100",
-          fontSize: s * 0.33,
-          fontWeight: 900,
-        }}
-      >
-        UC
-      </div>
-    </div>
-  );
+// The UC stack picture as a data URL.
+async function ucDataUrl() {
+  const file = await readFile(path.join(process.cwd(), "public/images/uc.png"));
+  return `data:image/png;base64,${file.toString("base64")}`;
 }
 
 // The hero artwork (public/images/hero.*) as a data URL, if there is one.
@@ -60,7 +32,7 @@ async function heroDataUrl() {
 }
 
 export default async function OpenGraphImage() {
-  const hero = await heroDataUrl();
+  const [hero, uc] = await Promise.all([heroDataUrl(), ucDataUrl()]);
   return new ImageResponse(
     (
       <div
@@ -98,8 +70,10 @@ export default async function OpenGraphImage() {
           />
         )}
         <div style={{ display: "flex", flexDirection: "column", maxWidth: hero ? 500 : 680 }}>
-          <div style={{ display: "flex", fontSize: 34, fontWeight: 800, letterSpacing: 2 }}>
-            UC<span style={{ color: "#fbbf24" }}>SHOP</span>
+          <div style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 34, fontWeight: 800, letterSpacing: 2 }}>
+            <img src={uc} alt="" width={84} height={71} />
+            <span>UC</span>
+            <span style={{ color: "#fbbf24", marginLeft: -14 }}>SHOP</span>
           </div>
           <div style={{ display: "flex", flexDirection: "column", marginTop: 24, fontSize: hero ? 76 : 84, fontWeight: 900, lineHeight: 1 }}>
             <span>BUY PUBG</span>
@@ -123,7 +97,7 @@ export default async function OpenGraphImage() {
             Telegram: @{TELEGRAM_USERNAME}
           </div>
         </div>
-        {!hero && <Coin size={330} />}
+        {!hero && <img src={uc} alt="" width={420} height={357} />}
       </div>
     ),
     size,

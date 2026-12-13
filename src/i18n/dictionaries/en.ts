@@ -3,7 +3,7 @@
 const en = {
   meta: {
     title: "Buy PUBG Mobile UC Fast & Safe by Player ID | UC Shop",
-    description: "Buy PUBG Mobile UC fast and safe by Player ID. UC top-up in 5–15 minutes, no password needed, real support. Order on Telegram @uc_shop_pubg_uc.",
+    description: "Buy PUBG Mobile UC fast and safe by Player ID. UC top-up in 5–15 minutes, no password needed, real support. Order on Telegram @uc_pubg_online.",
     keywords: ["buy PUBG Mobile UC", "PUBG UC top up", "PUBG Mobile UC shop", "UC top up by Player ID", "buy UC on Telegram", "PUBG UC instant delivery"],
   },
   about: {

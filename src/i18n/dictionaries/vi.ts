@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 const vi: Dictionary = {
   meta: {
     title: "Nạp UC PUBG Mobile Nhanh Chóng, An Toàn | UC Shop",
-    description: "Nạp UC PUBG Mobile nhanh và an toàn bằng ID người chơi. Nhận UC trong 5–15 phút, không cần mật khẩu, có hỗ trợ tận tình. Đặt hàng qua Telegram @uc_shop_pubg_uc.",
+    description: "Nạp UC PUBG Mobile nhanh và an toàn bằng ID người chơi. Nhận UC trong 5–15 phút, không cần mật khẩu, có hỗ trợ tận tình. Đặt hàng qua Telegram @uc_pubg_online.",
     keywords: ["nạp UC PUBG Mobile", "mua UC PUBG", "nạp UC bằng ID", "shop UC PUBG", "nạp PUBG Mobile", "mua UC qua Telegram"],
   },
   about: {

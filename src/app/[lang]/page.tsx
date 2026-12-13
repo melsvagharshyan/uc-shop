@@ -3,10 +3,12 @@ import PackPicker from "@/components/PackPicker";
 import Embers from "@/components/Embers";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import RecentOrders from "@/components/RecentOrders";
-import { TelegramIcon, UcCoin } from "@/components/icons";
+import { TelegramIcon } from "@/components/icons";
+import UcImage from "@/components/UcImage";
 import { localeInfo } from "@/i18n/config";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { findImage } from "@/lib/images";
+import { getLocalPrices } from "@/lib/pricing";
 import StructuredData from "@/components/StructuredData";
 import { PACKS, RECENT_ORDERS, TELEGRAM_URL, TELEGRAM_USERNAME } from "@/lib/shop";
 
@@ -33,10 +35,11 @@ const PERK_ICONS = ["⚡", "🛡️", "💬"];
 
 export default async function Home() {
   const [locale, t] = await Promise.all([getLocale(), getDictionary()]);
+  const prices = await getLocalPrices(locale);
   const images = getImages();
   return (
     <div className="relative min-h-screen overflow-x-clip">
-      <StructuredData locale={locale} t={t} />
+      <StructuredData locale={locale} t={t} prices={prices} />
       {/* Page background */}
       <div className="page-bg fixed inset-0 -z-20 overflow-hidden">
         {images.bg && (
@@ -51,7 +54,7 @@ export default async function Home() {
       <header className="sticky top-0 z-50 px-3 pt-3 sm:px-6">
         <nav className="glass mx-auto flex max-w-6xl items-center justify-between rounded-2xl px-4 py-3">
           <a href="#" className="flex items-center gap-2">
-            <UcCoin className="h-8 w-8" />
+            <UcImage alt="UC Shop" sizes="48px" priority className="w-10" />
             <span className="font-display text-xl font-bold tracking-wide text-white">
               UC<span className="text-amber-400">SHOP</span>
             </span>
@@ -110,7 +113,7 @@ export default async function Home() {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#packs" className="btn-gold btn-pulse flex items-center gap-2 rounded-2xl px-7 py-4 text-lg font-bold">
-                  <UcCoin className="h-6 w-6" />
+                  <UcImage sizes="40px" className="w-8 -my-1" />
                   {t.hero.buyNow}
                 </a>
                 <a
@@ -156,7 +159,7 @@ export default async function Home() {
             <h2 className="font-display text-4xl font-bold uppercase text-white sm:text-5xl">{t.packs.title}</h2>
             <p className="mt-2 text-white/60">{t.packs.subtitle}</p>
           </div>
-          <PackPicker t={t.packs} languageName={localeInfo(locale).name} />
+          <PackPicker t={t.packs} languageName={localeInfo(locale).name} prices={prices} />
         </section>
 
         {/* Recent top-ups */}

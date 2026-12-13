@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 const ptBR: Dictionary = {
   meta: {
     title: "Comprar UC PUBG Mobile Rápido e Seguro | UC Shop",
-    description: "Compre UC do PUBG Mobile com rapidez e segurança pelo ID do jogador. Recarga em 5–15 minutos, sem senha, com suporte de verdade. Peça pelo Telegram @uc_shop_pubg_uc.",
+    description: "Compre UC do PUBG Mobile com rapidez e segurança pelo ID do jogador. Recarga em 5–15 minutos, sem senha, com suporte de verdade. Peça pelo Telegram @uc_pubg_online.",
     keywords: ["comprar UC PUBG Mobile", "recarga UC PUBG", "UC PUBG pelo ID", "loja de UC PUBG", "comprar UC Telegram", "recarga UC rápida"],
   },
   about: {

@@ -6,9 +6,6 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.uc-sho
 
 export const SITE_NAME = "UC Shop";
 
-// Currency code for search engines (ISO 4217), matching CURRENCY in shop.ts.
-export const CURRENCY_CODE = "USD";
-
 // Optional: verification codes from Google Search Console, Bing Webmaster
 // Tools and Yandex Webmaster (Yandex matters for Russian and Uzbek searches).
 export const VERIFICATION = {

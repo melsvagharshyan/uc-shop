@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 const zhTW: Dictionary = {
   meta: {
     title: "絕地求生M PUBG MOBILE UC 儲值：快速又安全 | UC Shop",
-    description: "憑玩家 ID 快速又安全地購買 PUBG MOBILE（絕地求生M）UC。5–15 分鐘到帳，不需密碼，真人客服。透過 Telegram 下單：@uc_shop_pubg_uc。",
+    description: "憑玩家 ID 快速又安全地購買 PUBG MOBILE（絕地求生M）UC。5–15 分鐘到帳，不需密碼，真人客服。透過 Telegram 下單：@uc_pubg_online。",
     keywords: ["絕地求生M UC 儲值", "PUBG Mobile UC 儲值", "玩家 ID 儲值", "UC 商店", "Telegram 買 UC", "UC 快速到帳"],
   },
   about: {

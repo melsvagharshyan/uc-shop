@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 const ms: Dictionary = {
   meta: {
     title: "Top Up UC PUBG Mobile Pantas & Selamat | UC Shop",
-    description: "Top up UC PUBG Mobile dengan pantas dan selamat melalui Player ID. UC masuk dalam 5–15 minit, tanpa kata laluan, dengan sokongan sebenar. Pesan di Telegram @uc_shop_pubg_uc.",
+    description: "Top up UC PUBG Mobile dengan pantas dan selamat melalui Player ID. UC masuk dalam 5–15 minit, tanpa kata laluan, dengan sokongan sebenar. Pesan di Telegram @uc_pubg_online.",
     keywords: ["top up UC PUBG", "beli UC PUBG Mobile", "reload UC PUBG", "top up UC guna ID", "kedai UC PUBG", "beli UC Telegram"],
   },
   about: {

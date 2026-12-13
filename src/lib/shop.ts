@@ -1,9 +1,18 @@
 // ─── Edit everything about your shop here ────────────────────────────────
 
-export const TELEGRAM_USERNAME = "uc_shop_pubg_uc";
+export const TELEGRAM_USERNAME = "uc_pubg_online";
 export const TELEGRAM_URL = `https://t.me/${TELEGRAM_USERNAME}`;
 
 export const CURRENCY = "$";
+
+// Pack prices below are in US dollars. Each language shows them converted
+// to its own currency (set per language in src/i18n/config.ts) using
+// exchange rates refreshed automatically every few hours.
+//
+// To use your own fixed rate for a currency instead of the market rate,
+// add it here as "units per 1 US dollar", for example:
+//   MMK: 4500,
+export const RATE_OVERRIDES: Partial<Record<string, number>> = {};
 
 export type UcPack = {
   id: string;
@@ -57,11 +66,18 @@ export function formatOrderDate(date: string, locale = "en") {
 
 // The order message stays in English so you can always read it; it also
 // tells you which language the customer uses, so you can reply in it.
-export function telegramOrderLink(pack?: UcPack, playerId?: string, languageName?: string) {
+export function telegramOrderLink(
+  pack?: UcPack,
+  playerId?: string,
+  languageName?: string,
+  localPrice?: string,
+) {
   if (!pack) return TELEGRAM_URL;
+  const usd = `${CURRENCY}${pack.price}`;
+  const price = localPrice && !localPrice.includes(usd) ? `${localPrice} ≈ ${usd}` : usd;
   const lines = [
     "Hi! I want to buy UC 🎮",
-    `Pack: ${(pack.uc + pack.bonus).toLocaleString("en-US")} UC (${CURRENCY}${pack.price})`,
+    `Pack: ${(pack.uc + pack.bonus).toLocaleString("en-US")} UC (${price})`,
   ];
   if (playerId?.trim()) lines.push(`Player ID: ${playerId.trim()}`);
   if (languageName && languageName !== "English") lines.push(`Language: ${languageName}`);
